@@ -1,0 +1,263 @@
+{
+  "app": "PersonalExpenseTracker",
+  "version": 1,
+  "savedAt": "2026-11-25 13:57:53",
+  "entries": [
+    {
+      "id": "d8bf6e65",
+      "type": "income",
+      "amount": 250000,
+      "category": "Salary",
+      "date": "2026-09-01",
+      "description": "Monthly salary"
+    },
+    {
+      "id": "9b118a60",
+      "type": "expense",
+      "amount": 75000,
+      "category": "Housing",
+      "date": "2026-09-03",
+      "description": "Rent"
+    },
+    {
+      "id": "d3ad6d28",
+      "type": "expense",
+      "amount": 32500,
+      "category": "Food",
+      "date": "2026-09-06",
+      "description": "Market groceries"
+    },
+    {
+      "id": "12c31f5b",
+      "type": "expense",
+      "amount": 40000,
+      "category": "Education",
+      "date": "2026-09-08",
+      "description": "School fees"
+    },
+    {
+      "id": "ab16962e",
+      "type": "expense",
+      "amount": 12000,
+      "category": "Transport",
+      "date": "2026-09-10",
+      "description": "Taxi and moto-taxi"
+    },
+    {
+      "id": "e2f7e8ab",
+      "type": "expense",
+      "amount": 15500,
+      "category": "Bills",
+      "date": "2026-09-12",
+      "description": "Electricity and water"
+    },
+    {
+      "id": "57cbc8e8",
+      "type": "income",
+      "amount": 100000,
+      "category": "Freelance",
+      "date": "2026-09-15",
+      "description": "Client design project"
+    },
+    {
+      "id": "f3c1fe93",
+      "type": "expense",
+      "amount": 8500,
+      "category": "Health",
+      "date": "2026-09-17",
+      "description": "Pharmacy"
+    },
+    {
+      "id": "4f795ab4",
+      "type": "expense",
+      "amount": 18000,
+      "category": "Food",
+      "date": "2026-09-19",
+      "description": "Supermarket"
+    },
+    {
+      "id": "90add17e",
+      "type": "expense",
+      "amount": 15000,
+      "category": "Leisure",
+      "date": "2026-09-22",
+      "description": "Night out with friends"
+    },
+    {
+      "id": "5b85f6f4",
+      "type": "expense",
+      "amount": 8000,
+      "category": "Bills",
+      "date": "2026-09-25",
+      "description": "Internet plan"
+    },
+    {
+      "id": "a52f18ed",
+      "type": "income",
+      "amount": 250000,
+      "category": "Salary",
+      "date": "2026-10-01",
+      "description": "Monthly salary"
+    },
+    {
+      "id": "20281dad",
+      "type": "expense",
+      "amount": 75000,
+      "category": "Housing",
+      "date": "2026-10-03",
+      "description": "Rent"
+    },
+    {
+      "id": "667f41d8",
+      "type": "expense",
+      "amount": 32500,
+      "category": "Food",
+      "date": "2026-10-06",
+      "description": "Market groceries"
+    },
+    {
+      "id": "43ba7c9f",
+      "type": "expense",
+      "amount": 12000,
+      "category": "Transport",
+      "date": "2026-10-10",
+      "description": "Taxi and moto-taxi"
+    },
+    {
+      "id": "c0259ea4",
+      "type": "expense",
+      "amount": 15500,
+      "category": "Bills",
+      "date": "2026-10-12",
+      "description": "Electricity and water"
+    },
+    {
+      "id": "a40b07be",
+      "type": "income",
+      "amount": 30000,
+      "category": "Sales",
+      "date": "2026-10-14",
+      "description": "Sold an old phone"
+    },
+    {
+      "id": "34cd84c7",
+      "type": "income",
+      "amount": 80000,
+      "category": "Freelance",
+      "date": "2026-10-15",
+      "description": "Client design project"
+    },
+    {
+      "id": "d76abd88",
+      "type": "expense",
+      "amount": 18000,
+      "category": "Food",
+      "date": "2026-10-19",
+      "description": "Supermarket"
+    },
+    {
+      "id": "9cf57c25",
+      "type": "expense",
+      "amount": 12500,
+      "category": "Leisure",
+      "date": "2026-10-22",
+      "description": "Night out with friends"
+    },
+    {
+      "id": "cc7cc2b0",
+      "type": "expense",
+      "amount": 8000,
+      "category": "Bills",
+      "date": "2026-10-25",
+      "description": "Internet plan"
+    },
+    {
+      "id": "1d5f87f0",
+      "type": "expense",
+      "amount": 22000,
+      "category": "Shopping",
+      "date": "2026-10-27",
+      "description": "Clothes"
+    },
+    {
+      "id": "5d2c8cfe",
+      "type": "income",
+      "amount": 250000,
+      "category": "Salary",
+      "date": "2026-11-01",
+      "description": "Monthly salary"
+    },
+    {
+      "id": "f3d9c2d1",
+      "type": "expense",
+      "amount": 75000,
+      "category": "Housing",
+      "date": "2026-11-03",
+      "description": "Rent"
+    },
+    {
+      "id": "e7683f24",
+      "type": "expense",
+      "amount": 32500,
+      "category": "Food",
+      "date": "2026-11-06",
+      "description": "Market groceries"
+    },
+    {
+      "id": "1b1b5110",
+      "type": "expense",
+      "amount": 5000,
+      "category": "Health",
+      "date": "2026-11-09",
+      "description": "Doctor visit"
+    },
+    {
+      "id": "9c5db10c",
+      "type": "expense",
+      "amount": 12000,
+      "category": "Transport",
+      "date": "2026-11-10",
+      "description": "Taxi and moto-taxi"
+    },
+    {
+      "id": "44d9416d",
+      "type": "expense",
+      "amount": 15500,
+      "category": "Bills",
+      "date": "2026-11-12",
+      "description": "Electricity and water"
+    },
+    {
+      "id": "c70c1d94",
+      "type": "income",
+      "amount": 60000,
+      "category": "Freelance",
+      "date": "2026-11-15",
+      "description": "Client design project"
+    },
+    {
+      "id": "1c656ef3",
+      "type": "expense",
+      "amount": 18000,
+      "category": "Food",
+      "date": "2026-11-19",
+      "description": "Supermarket"
+    },
+    {
+      "id": "1d1bd89b",
+      "type": "expense",
+      "amount": 10000,
+      "category": "Leisure",
+      "date": "2026-11-22",
+      "description": "Night out with friends"
+    },
+    {
+      "id": "c007c1d0",
+      "type": "expense",
+      "amount": 8000,
+      "category": "Bills",
+      "date": "2026-11-25",
+      "description": "Internet plan"
+    }
+  ]
+}

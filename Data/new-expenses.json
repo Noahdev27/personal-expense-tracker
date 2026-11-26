@@ -1,0 +1,23 @@
+{
+  "app": "PersonalExpenseTracker",
+  "version": 1,
+  "savedAt": "2026-11-25 14:28:36",
+  "entries": [
+    {
+      "id": "7380f5b4",
+      "type": "expense",
+      "amount": 35000,
+      "category": "Food",
+      "date": "2026-11-25",
+      "description": ""
+    },
+    {
+      "id": "853bbb9b",
+      "type": "expense",
+      "amount": 23500,
+      "category": "Housing",
+      "date": "2026-11-25",
+      "description": ""
+    }
+  ]
+}
